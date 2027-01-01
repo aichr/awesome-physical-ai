@@ -90,6 +90,7 @@ Curated resources for Physical AI — where robotics, machine learning, and embo
 - [MuJoCo](https://github.com/deepmind/mujoco) 📄 - Multi-Joint Dynamics with Contact.
 - [PyBullet](https://github.com/bulletphysics/bullet3) - Physics simulation.
 - **Gymnasium** - Standard RL API. [GitHub](https://github.com/Farama-Foundation/Gymnasium)
+- [BotsTest AI Lab](https://ai.botstest.com/) - Zero-install browser embodied-AI and MuJoCo WASM workbench with 74 official robot models, 41 benchmarks, 18 VLA policy specs (ACT, SmolVLA, π0.5, RT-1-X), and an OXE/LeRobot/OpenPI lab.
 
 ### Task-Specific
 
